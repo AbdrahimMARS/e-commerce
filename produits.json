@@ -1,0 +1,27 @@
+{
+    "1": {
+        "name": "iPhone 17 Pro Max",
+        "price": 12000,
+        "stock": 10
+    },
+    "2": {
+        "name": "MacBook",
+        "price": 14500,
+        "stock": 5
+    },
+    "3": {
+        "name": "AirPods",
+        "price": 500,
+        "stock": 15
+    },
+    "4": {
+        "name": "Samsung Galaxy Note 20 Ultra",
+        "price": 9500,
+        "stock": 8
+    },
+    "5": {
+        "name": "Casque",
+        "price": 380,
+        "stock": 12
+    }
+}
